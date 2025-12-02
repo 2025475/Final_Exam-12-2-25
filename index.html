@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vows and Venues- Wedding Planning Services </title>
+    <link href="style.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <!--kay gab-->
+    <div class="navbar">
+        <img src="pic/logo-dark-transparent.png" alt="Elegant Events Logo" class="logo" width="100px">
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#tips">Tips</a></li>
+            <li><a href="#team">Team</a></li>  <!-- Added link to new Team section -->
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </div>
+
+    <!--kay gab uli-->
+    <div class="banner" id="home">
+        <img src="pic/ring.jpg" alt="Main Picture" class="main-pic">
+        <div class="content">
+            <h1>Welcome to Vows and Venues</h1>
+            <p>Your dream wedding or event, perfectly planned. Tailored packages starting at &#8369;10,000.</p>
+            <button onclick="location.href='#services'">Explore Packages</button> <!--button -->
+        </div>
+    </div>
+
+
+
+    <!--kay sam text lang bwahaha-->
+    <div class="container">
+        <!-- Services Section (Repurposed from About) -->
+        <section class="section services" id="services">
+            <h2>Our Services</h2>
+            <p>We offer comprehensive wedding and event planning, including venue selection, catering, decor,
+                photography, and day-of coordination. Our packages are customizable to fit your vision.</p>
+            <ul class="services-list">
+                <li><strong>Wedding Planning:</strong> Full-service coordination for intimate or grand ceremonies.</li>
+                <li><strong>Event Management:</strong> Corporate events, parties, and celebrations.</li>
+                <li><strong>Custom Packages:</strong> Basic (&#8369;10,000), Premium (&#8369;29,999), Deluxe (&#8369;40,000+).</li>
+            </ul>
+            <button onclick="location.href='#contact'">Get a Free Quote</button>
+        </section>
+
+
+
+
+        <!--kay gab-->
+        <!-- Gallery Section with Slider -->
+        <section class="section gallery" id="gallery">
+            <h2>Event Gallery</h2>
+            <div class="slider-container">
+                <div class="slider" id="slider">
+                    <div class="slide">
+                        <img src="pic/sea.jpg" alt="Sea Wedding">
+                        <div class="hover-info">Stunning beach wedding – See this in our Deluxe Package.</div>
+                    </div>
+                    <div class="slide">
+                        <img src="pic/creative.jpg" alt="creative">
+                        <div class="hover-info">Elegant corporate gala – Professional and seamless.</div>
+                    </div>
+                    <div class="slide">
+                        <img src="pic/food.jpg" alt="food">
+                        <div class="hover-info">Food Catering – With Different style of cuisines.</div>
+                    </div>
+                    <div class="slide">
+                        <img src="pic/damo.jpg" alt="damo">
+                        <div class="hover-info">Romantic anniversary event – Tailored to perfection.</div>
+                    </div>
+                    <div class="slide">
+                        <img src="pic/engagement.jpg" alt="Engagement Party">
+                        <div class="hover-info">Charming engagement party – Start your journey with us.</div>
+                    </div>
+                    <div class="slide">
+                        <img src="pic/gathering.jpg" alt="Holiday Event">
+                        <div class="hover-info"> Celebrate to your hearts content – Full planning included.</div>
+                    </div>
+                </div>
+                <!--slide prev and next-->
+                <button class="slider-btn prev" onclick="prevSlide()">&#10094;</button>
+                <button class="slider-btn next" onclick="nextSlide()">&#10095;</button>
+            </div>
+        </section>
+
+
+
+
+
+        <!--Kay cimatu-->
+        <!-- Reviews Section -->
+        <section class="section reviews" id="reviews">
+            <h2>Client Reviews</h2>
+            <div class="reviews-list">
+                <div class="review-item">
+                    <p>"Our wedding was flawless thanks to Elegant Events! Highly recommend their Premium Package."</p>
+                    <cite>- Sarah & John, 2023</cite>
+                    <span>★★★★★</span>
+                </div>
+                <div class="review-item">
+                    <p>"They handled our corporate event perfectly. Professional and stress-free."</p>
+                    <cite>- Emily R., Business Owner</cite>
+                    <span>★★★★★</span>
+                </div>
+                <div class="review-item">
+                    <p>"Amazing attention to detail. Our anniversary was unforgettable!"</p>
+                    <cite>- Mike & Lisa, 2022</cite>
+                    <span>★★★★★</span>
+                </div>
+                <div class="review-item">
+                    <p>"Everything was perfect from start to finish. Our wedding day felt magical thanks to their amazing service!"</p>
+                    <cite>- Anna & Rob, 2023</cite>
+                    <span>★★★★★</span>
+                </div>
+                <div class="review-item">
+                    <p>"They made our special day stress-free and beautiful. We loved every detail and couldn’t have asked for more."</p>
+                    <cite>- Sarah & James, 2024</cite>
+                    <span>★★★★★</span>
+                </div>
+            </div>
+            <p>Average Rating: 4.9/5 from 200+ Clients</p>
+        </section>
+
+
+
+
+
+        <!--kay ben or sam-->
+        <!-- Tips Section (New, added after Reviews) -->
+        <section class="section tips" id="tips">
+            <h2>Planning Tips & Advice</h2>
+            <article>
+                <h3>Top 10 Wedding Trends for 2024</h3>
+                <p>From sustainable decor to personalized vows, stay ahead with these trends. <a href="#services">Book
+                        our planning service</a> to incorporate them.</p>
+            </article>
+            <article>
+                <h3>How to Choose the Perfect Venue</h3>
+                <p>Consider location, capacity, and ambiance. We can help scout options!</p>
+            </article>
+            <article>
+            <h3>Budgeting Tips for Your Event</h3>
+            <p>Track expenses early and allocate funds wisely—aim for 50% on essentials like venue and catering. Use our <a href="#services">custom packages</a> to stay within budget.</p>
+    </article>
+        </section>
+
+        <!--Core Team Section -->
+        <section class="section team" id="team">
+            <h2>Meet Our Core Team</h2>
+            <p>Our dedicated team brings expertise and passion to every event. Get personalized planning tips from our experts!</p>
+            <div class="team-cards">
+                <div class="card">
+                    <img src="pic/GAB.jpg" alt="GABRIEL">
+                    <h4>Gabriel Abayon</h4>
+                    <p>Tip: Always start planning 6-12 months in advance for the best results.</p>
+                </div>
+                <div class="card">
+                    <img src="pic/SAMEM.jpg" alt="SAMEM">
+                    <h4>Samem Inidal</h4>
+                    <p>Tip: Budget wisely – allocate 50% for venue and catering.</p>
+                </div>
+                <div class="card">
+                    <img src="pic/CIMATU.jpg" alt="JOHN">
+                    <h4>John Carl Cimatu</h4>
+                    <p>Tip: Personalize your event with custom decor and themes.</p>
+                </div>
+                <div class="card">
+                    <img src="pic/BEN.jpg" alt="BEN">
+                    <h4>Benedick Aguinalde</h4>
+                    <p>Tip: Communicate openly with your planner for a stress-free experience.</p>
+                </div>
+            </div>
+        </section>
+
+
+        <!--kay ben -->
+        <!-- Contact Section (New, added at the end) -->
+         <center>
+        <section class="section contact" id="contact">
+            <h2>Contact Us</h2>
+            <form action="#" method="post"> <!-- Replace with actual form handler -->
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <select>
+                    <option>Wedding</option>
+                    <option>Corporate Event</option>
+                    <option>Other</option>
+                </select>
+                <textarea placeholder="Tell us about your event" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+            <div class="contact-info">
+                <p>Phone: +631234567890</p>
+                <p>Email: <a href="_blank">vowsandvenue@gmail.com</a></p>
+                <p>Address: Session rd baguio city</p>
+            </div>
+        </section>
+        </center>
+
+
+        <!--kahit kanino-->
+        <!-- Footer Section -->
+        <footer>
+            <p>&copy; Vows And Venues. All rights reserved.</p>
+        </footer>
+    </div>
+
+
+
+    <!--kay gab-->
+    <script>
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.slide');
+        const totalSlides = slides.length;
+        function showSlide(index) {
+            const slider = document.getElementById('slider');
+            if (index >= totalSlides) {
+                currentSlide = 0;
+            } else if (index < 0) {
+                currentSlide = totalSlides - 1;
+            } else {
+                currentSlide = index;
+            }
+            slider.style.transform = `translateX(-${currentSlide * 100}%)`;
+        }
+        function nextSlide() {
+            showSlide(currentSlide + 1);
+        }
+        function prevSlide() {
+            showSlide(currentSlide - 1);
+        }
+        setInterval(nextSlide, 5000);
+    </script>
+</body>
+
+</html>
